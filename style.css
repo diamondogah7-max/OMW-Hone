@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+}
+
+header {
+    background: #111;
+    text-align: center;
+    padding: 25px 10px;
+    border-bottom: 2px solid #d4af37;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 45px;
+    font-weight: bold;
+    letter-spacing: 5px;
+}
+
+header p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+.hero {
+    min-height: 420px;
+    padding: 100px 20px;
+    text-align: center;
+    background: linear-gradient(
+        rgba(0,0,0,0.7),
+        rgba(0,0,0,0.9)
+    );
+}
+
+.hero h1 {
+    color: #d4af37;
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #d4af37;
+    color: black;
+    padding: 13px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #d4af37;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+.music-card {
+    background: #151515;
+    border: 1px solid #333;
+    max-width: 350px;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.cover {
+    background: #292929;
+    padding: 35px;
+    font-size: 55px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.music-card h3 {
+    color: #d4af37;
+    margin-bottom: 10px;
+}
+
+.music-card p {
+    color: #aaa;
+    margin-bottom: 15px;
+}
+
+audio {
+    width: 100%;
+}
+
+.about {
+    background: #111;
+    line-height: 1.9;
+}
+
+.about p {
+    max-width: 650px;
+    margin: auto;
+    color: #ccc;
+}
+
+footer {
+    background: #151515;
+    padding: 35px 10px;
+    text-align: center;
+    border-top: 2px solid #d4af37;
+    line-height: 2;
+}
+
+footer h2 {
+    color: #d4af37;
+}
+
+@media (max-width: 480px) {
+    .hero h1 {
+        font-size: 29px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .section {
+        padding: 40px 15px;
+    }
+}
